@@ -1,0 +1,7 @@
+- Comment this
+
+# if(MSVC)
+# 	add_definitions(-W3)
+# else()
+# 	add_definitions(-Wno-error)
+# endif()
